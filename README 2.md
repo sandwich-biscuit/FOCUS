@@ -31,7 +31,7 @@ python select_keyframe.py \
     --dataset_name longvideobench \
     --dataset_path ./datasets/longvideobench \
     --output_dir focus_blip \
-    --num_keyframes 64 \
+    --num_keyframes 16 \
     --batch_size 32 \
     --blip_model large
 ```

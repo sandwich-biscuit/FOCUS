@@ -1,0 +1,30 @@
+{
+  "gpu_usage": {
+    "total_gpu_hours": 0.10042148219214546,
+    "num_workers": 8,
+    "avg_gpu_hours_per_worker": 0.012552685274018182
+  },
+  "budget_usage": {
+    "total_budget_used": 537,
+    "total_videos_processed": 10,
+    "total_frames": 951,
+    "total_duration_sec": 951.0,
+    "total_duration_hours": 0.26416666666666666,
+    "frame_speedup": 1.770949720670391,
+    "time_speedup": 1.770949720670391
+  },
+  "algorithm_params": {
+    "blip_model": "large",
+    "top_ratio": 0.2,
+    "extra_samples_per_region": 2,
+    "min_variance_threshold": 1e-06,
+    "temperature": 0.06,
+    "fine_uniform_ratio": 0.5,
+    "interpolation_method": "nearest",
+    "final_min_arms": 4,
+    "final_max_arms": 32
+  },
+  "timestamp": "2026-11-29 13:14:05",
+  "output_path": "./selected_frames/longvideobench/focus_blip/selected_frames.json",
+  "experiment_name": "focus_blip"
+}

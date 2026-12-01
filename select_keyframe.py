@@ -369,7 +369,14 @@ def main():
     gpu_count = torch.cuda.device_count()
     print(f"Available GPUs: {gpu_count}")
 
-    ray.init()
+    # ray.init()
+    ray.init(
+    runtime_env={
+        "env_vars": {
+            "HF_ENDPOINT": "https://hf-mirror.com"
+        }
+    }
+)
     DP_SIZE = min(8, gpu_count)
     print(f"Using {DP_SIZE} workers")
 
