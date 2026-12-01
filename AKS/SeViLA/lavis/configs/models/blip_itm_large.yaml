@@ -7,8 +7,8 @@ model:
   arch: blip_image_text_matching
 
   load_finetuned: True
-  finetuned: "https://storage.googleapis.com/sfr-vision-language-research/BLIP/models/model_large_retrieval_coco.pth"
-
+  finetuned: "/data5/weijiaxin01/FOCUS/checkpoints/model_large_retrieval_coco.pth"
+  
   # vit encoder
   vit_type: "large"
   vit_grad_ckpt: False
